@@ -17,6 +17,7 @@ https://github.com/davidsandberg/facenet/wiki/Classifier-training-of-inception-r
 github cho đoạn code readtime 
 https://github.com/ishwarsawale/real-time-face-recognition-with-facenet/blob/master/detect_facese_real_time.py
 
-
+Học cách train
+https://towardsdatascience.com/how-to-train-a-tensorflow-face-object-detection-model-3599dcd0c26f
 
 
