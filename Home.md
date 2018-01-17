@@ -7,3 +7,16 @@ Post Single Images https://www.codeproject.com/Tips/481015/Rename-Resize-Upload-
 https://github.com/informramiz/opencv-face-recognition-python
 
 
+
+Những thứ cần xem cho việc nhận dang người !!  Facenet 
+https://www.linkedin.com/pulse/real-time-face-recognition-using-facenet-ishwar-sawale (đây là cái chính mà chúng ta không thể bỏ qua nó bao gốm các vận dụng nó vào realtime để có thể sửa và sử dụng)
+
+face-net và cách sử dụng
+https://github.com/davidsandberg/facenet/wiki/Classifier-training-of-inception-resnet-v1
+
+github cho đoạn code readtime 
+https://github.com/ishwarsawale/real-time-face-recognition-with-facenet/blob/master/detect_facese_real_time.py
+
+
+
+
