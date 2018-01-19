@@ -24,3 +24,6 @@ https://towardsdatascience.com/how-to-train-a-tensorflow-face-object-detection-m
 Cách ảnh để nhận diện 
 python src/align/align_dataset_mtcnn.py ~/datasets/casia/CASIA-maxpy-clean/ ~/datasets/casia/casia_maxpy_mtcnnpy_182 --image_size 182 --margin 44
 
+http://www.di.ens.fr/willow/research/headdetection/
+
+
