@@ -29,3 +29,7 @@ http://www.di.ens.fr/willow/research/headdetection/
 
 Các dataset so sánh với nhau 
 http://homepages.inf.ed.ac.uk/rbf/CVonline/Imagedbase.htm
+
+(Mình cảm thấy cái này rất hay)
+https://github.com/datitran/raccoon_dataset/blob/master/draw%20boxes.ipynb
+
