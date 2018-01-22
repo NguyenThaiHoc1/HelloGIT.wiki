@@ -33,3 +33,5 @@ http://homepages.inf.ed.ac.uk/rbf/CVonline/Imagedbase.htm
 (Mình cảm thấy cái này rất hay)
 https://github.com/datitran/raccoon_dataset/blob/master/draw%20boxes.ipynb
 
+(nên xem để tạp train)
+https://towardsdatascience.com/detecting-pikachu-on-android-using-tensorflow-object-detection-15464c7a60cd
