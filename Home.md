@@ -27,3 +27,5 @@ python src/align/align_dataset_mtcnn.py ~/datasets/casia/CASIA-maxpy-clean/ ~/da
 http://www.di.ens.fr/willow/research/headdetection/
 
 
+Các dataset so sánh với nhau 
+http://homepages.inf.ed.ac.uk/rbf/CVonline/Imagedbase.htm
