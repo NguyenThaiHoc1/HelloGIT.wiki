@@ -35,3 +35,7 @@ https://github.com/datitran/raccoon_dataset/blob/master/draw%20boxes.ipynb
 
 (nên xem để tạp train)
 https://towardsdatascience.com/detecting-pikachu-on-android-using-tensorflow-object-detection-15464c7a60cd
+
+
+
+https://github.com/aosokin/cnn_head_detection
