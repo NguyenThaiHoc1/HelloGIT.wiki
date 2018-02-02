@@ -44,3 +44,9 @@ https://github.com/aosokin/cnn_head_detection
 https://gist.github.com/Nixonite/bc2f69b0c4430211bcad (convert .mat to .csv)
 counting 
 http://www.femb.com.mx/people-counter/people-counter-with-opencv-python/
+
+
+
+Nhan Dien Moi
+https://medium.com/@ageitgey/machine-learning-is-fun-part-4-modern-face-recognition-with-deep-learning-c3cffc121d78
+https://github.com/ageitgey/face_recognition
