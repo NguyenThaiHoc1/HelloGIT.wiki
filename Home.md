@@ -53,3 +53,7 @@ https://github.com/ageitgey/face_recognition
 
 
 https://github.com/bearsprogrammer/real-time-deep-face-recognition
+
+
+how to train tensorflow : https://github.com/datacamp/datacamp-community-tutorials/blob/master/TensorFlow%20Tutorial%20For%20Beginners/TensorFlow%20Tutorial%20For%20Beginners.ipynb
+
