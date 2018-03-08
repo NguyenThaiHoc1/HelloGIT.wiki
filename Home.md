@@ -61,3 +61,11 @@ how to train tensorflow : https://github.com/datacamp/datacamp-community-tutoria
 Khuyet Diem 
 https://www.bayometric.com/fingerprint-vs-facial-recognition/
 
+UU diem 
+Highly collectable. Highly exposed due to location of face and larger details.
+
+Nhuoc Diem 👍 Low distinctiveness. Facial characteristics may repeat in people, e.g. in twins.
+Medium permanence and stability, may get affected by age.
+
+conclude 
+Despite being the part of physiological biometrics, fingerprint recognition considerably differ from facial recognition. Both the recognition methods have their own advantages and disadvantages, but none of them can replace each other. Facial recognition is good in mass surveillance applications at crowded places, while personal identification with user consent is better achieved by fingerprint recognition. Both the recognition methods have been used in law enforcement extensively. Biometrics has been a part of forensics for more than 100 years, while modern mass surveillance is performed with facial recognition systems by various law enforcement and national security agencies.
