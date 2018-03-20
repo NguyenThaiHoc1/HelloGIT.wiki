@@ -69,3 +69,9 @@ Medium permanence and stability, may get affected by age.
 
 conclude 
 Despite being the part of physiological biometrics, fingerprint recognition considerably differ from facial recognition. Both the recognition methods have their own advantages and disadvantages, but none of them can replace each other. Facial recognition is good in mass surveillance applications at crowded places, while personal identification with user consent is better achieved by fingerprint recognition. Both the recognition methods have been used in law enforcement extensively. Biometrics has been a part of forensics for more than 100 years, while modern mass surveillance is performed with facial recognition systems by various law enforcement and national security agencies.
+
+
+
+
+counting : 
+https://github.com/blacksteed232/PedestrianCounter/blob/master/traffic.py
