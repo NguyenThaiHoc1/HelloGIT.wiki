@@ -75,3 +75,11 @@ Despite being the part of physiological biometrics, fingerprint recognition cons
 
 counting : 
 https://github.com/blacksteed232/PedestrianCounter/blob/master/traffic.py
+
+
+Gender Recognition
+https://www.quora.com/Why-does-Google-Cloud-Vision-API-not-detect-gender-on-images-of-faces
+https://github.com/Sightengine
+https://github.com/Sightengine/client-python
+web: của nó https://sightengine.com/demo
+Package: https://pypi.python.org/pypi/sightengine/1.3.0
