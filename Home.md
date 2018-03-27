@@ -83,3 +83,6 @@ https://github.com/Sightengine
 https://github.com/Sightengine/client-python
 web: của nó https://sightengine.com/demo
 Package: https://pypi.python.org/pypi/sightengine/1.3.0
+
+
+Emotion : https://github.com/oarriaga/face_classification
