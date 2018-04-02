@@ -86,3 +86,10 @@ Package: https://pypi.python.org/pypi/sightengine/1.3.0
 
 
 Emotion : https://github.com/oarriaga/face_classification
+
+
+
+những ứng dụng của nhận diện khuôn mặt
+https://insights.innovatube.com/nh%E1%BB%AFng-%E1%BB%A9ng-d%E1%BB%A5ng-b%E1%BA%A5t-ng%E1%BB%9D-c%E1%BB%A7a-c%C3%B4ng-ngh%E1%BB%87-nh%E1%BA%ADn-di%E1%BB%87n-khu%C3%B4n-m%E1%BA%B7t-4991107be271
+
+https://en.wikipedia.org/wiki/Facial_recognition_system
