@@ -1,4 +1,6 @@
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
+https://cmusphinx.github.io/wiki/tutorialconcepts/
+
 
 Welcome to the HelloGIT wiki!
 https://github.com/abewley/sort
