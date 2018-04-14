@@ -101,3 +101,8 @@ https://en.wikipedia.org/wiki/Facial_recognition_system
 
 https://viblo.asia/p/machine-learning-that-thu-vi-6-nhan-dien-giong-noi-1Je5E8DylnL
 
+
+Java POST
+http://zetcode.com/java/getpostrequest/
+https://stackoverflow.com/questions/4205980/java-sending-http-parameters-via-post-method-easily
+
