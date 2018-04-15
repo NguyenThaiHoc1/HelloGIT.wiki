@@ -114,3 +114,6 @@ def count_substring(string, sub_string):
             if string[i:(i + sub_len)] == sub_string:
                 counter = counter + 1
     return counter
+
+
+https://viblo.asia/p/xu-ly-ngon-ngu-tu-nhien-voi-python-p1-GrLZDbXw5k0
