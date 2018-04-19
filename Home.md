@@ -117,3 +117,7 @@ def count_substring(string, sub_string):
 
 
 https://viblo.asia/p/xu-ly-ngon-ngu-tu-nhien-voi-python-p1-GrLZDbXw5k0
+
+
+
+https://www.quora.com/How-do-I-create-an-object-recognition-system-in-Python
