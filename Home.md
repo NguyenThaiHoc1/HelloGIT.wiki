@@ -129,3 +129,5 @@ https://www.quora.com/How-do-I-develop-an-AI-based-chatbot-in-Python-from-scratc
 https://dominhhai.github.io/vi/2017/10/what-is-rnn/
 
 https://tutorials.botsfloor.com/how-to-build-your-first-chatbot-c84495d4622d
+
+https://www.mc2-onseininshiki.com/item/amivoice-sp2-trial/
