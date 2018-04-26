@@ -121,3 +121,11 @@ https://viblo.asia/p/xu-ly-ngon-ngu-tu-nhien-voi-python-p1-GrLZDbXw5k0
 
 
 https://www.quora.com/How-do-I-create-an-object-recognition-system-in-Python
+
+
+ChatBot 
+https://www.quora.com/How-do-I-develop-an-AI-based-chatbot-in-Python-from-scratch
+
+https://dominhhai.github.io/vi/2017/10/what-is-rnn/
+
+https://tutorials.botsfloor.com/how-to-build-your-first-chatbot-c84495d4622d
