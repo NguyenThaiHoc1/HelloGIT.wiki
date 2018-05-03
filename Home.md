@@ -135,3 +135,5 @@ https://www.mc2-onseininshiki.com/item/amivoice-sp2-trial/
 
 1 so thu hay ho
  https://chatbotsjournal.com/25-chatbot-platforms-a-comparative-table-aeefc932eaff
+tieng anh 
+https://youngmarkets.wordpress.com/2009/11/23/i-hear-i-forget-i-see-i-remember-i-do-i-understand/
