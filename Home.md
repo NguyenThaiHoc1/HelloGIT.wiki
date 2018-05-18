@@ -144,3 +144,5 @@ window ML
 https://docs.microsoft.com/en-us/windows/uwp/machine-learning/conversion-samples
 https://blogs.technet.microsoft.com/machinelearning/2018/03/13/how-three-lines-of-code-and-windows-machine-learning-empower-net-developers-to-run-ai-locally-on-windows-10-devices/
 https://docs.microsoft.com/en-us/windows/uwp/machine-learning/get-started
+https://docs.microsoft.com/en-us/windows/uwp/machine-learning/overview
+https://towardsdatascience.com/machine-learning-nlp-text-classification-using-scikit-learn-python-and-nltk-c52b92a7c73a
