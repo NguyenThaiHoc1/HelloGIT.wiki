@@ -137,3 +137,10 @@ https://www.mc2-onseininshiki.com/item/amivoice-sp2-trial/
  https://chatbotsjournal.com/25-chatbot-platforms-a-comparative-table-aeefc932eaff
 tieng anh 
 https://youngmarkets.wordpress.com/2009/11/23/i-hear-i-forget-i-see-i-remember-i-do-i-understand/
+
+
+
+window ML
+https://docs.microsoft.com/en-us/windows/uwp/machine-learning/conversion-samples
+https://blogs.technet.microsoft.com/machinelearning/2018/03/13/how-three-lines-of-code-and-windows-machine-learning-empower-net-developers-to-run-ai-locally-on-windows-10-devices/
+https://docs.microsoft.com/en-us/windows/uwp/machine-learning/get-started
