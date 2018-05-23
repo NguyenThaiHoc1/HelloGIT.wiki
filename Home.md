@@ -146,3 +146,8 @@ https://blogs.technet.microsoft.com/machinelearning/2018/03/13/how-three-lines-o
 https://docs.microsoft.com/en-us/windows/uwp/machine-learning/get-started
 https://docs.microsoft.com/en-us/windows/uwp/machine-learning/overview
 https://towardsdatascience.com/machine-learning-nlp-text-classification-using-scikit-learn-python-and-nltk-c52b92a7c73a
+
+
+
+http://vforum.vn/diendan/showthread.php?59259-Bai-tap-trac-nghiem-cac-thi-trong-tieng-anh-co-dap-an-Tenses
+https://elight.edu.vn/so-sanh-cac-thi-trong-tieng-anh/
