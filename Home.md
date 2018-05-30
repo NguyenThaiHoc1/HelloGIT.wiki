@@ -151,3 +151,6 @@ https://towardsdatascience.com/machine-learning-nlp-text-classification-using-sc
 
 http://vforum.vn/diendan/showthread.php?59259-Bai-tap-trac-nghiem-cac-thi-trong-tieng-anh-co-dap-an-Tenses
 https://elight.edu.vn/so-sanh-cac-thi-trong-tieng-anh/
+
+
+https://techmaster.vn/posts/33616/ki-thuat-ipc-trong-kien-truc-microservice
