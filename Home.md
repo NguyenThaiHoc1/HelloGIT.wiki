@@ -154,3 +154,8 @@ https://elight.edu.vn/so-sanh-cac-thi-trong-tieng-anh/
 
 
 https://techmaster.vn/posts/33616/ki-thuat-ipc-trong-kien-truc-microservice
+
+
+Object Detection
+With ObjectCV 
+https://github.com/llSourcell/Object_Detection_demo_LIVE
