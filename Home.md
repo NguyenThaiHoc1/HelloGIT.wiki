@@ -166,3 +166,6 @@ https://github.com/llSourcell/Object_Detection_demo_LIVE
 quan trong ve CNN 
 thông tin chi tiết trong Tensorlfow 
 https://medium.com/@williamkoehrsen/facial-recognition-using-googles-convolutional-neural-network-5aa752b4240e
+http://maxmelnick.com/2016/08/31/final-project.html
+Chứng minh Inception_v3 in tensorflow: (PDF)
+https://arxiv.org/pdf/1512.00567v3.pdf
