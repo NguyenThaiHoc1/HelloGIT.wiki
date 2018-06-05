@@ -153,9 +153,16 @@ http://vforum.vn/diendan/showthread.php?59259-Bai-tap-trac-nghiem-cac-thi-trong-
 https://elight.edu.vn/so-sanh-cac-thi-trong-tieng-anh/
 
 
+
+
 https://techmaster.vn/posts/33616/ki-thuat-ipc-trong-kien-truc-microservice
 
 
 Object Detection
 With ObjectCV 
 https://github.com/llSourcell/Object_Detection_demo_LIVE
+
+
+quan trong ve CNN 
+thông tin chi tiết trong Tensorlfow 
+https://medium.com/@williamkoehrsen/facial-recognition-using-googles-convolutional-neural-network-5aa752b4240e
