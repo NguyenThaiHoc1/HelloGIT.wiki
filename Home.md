@@ -169,3 +169,5 @@ https://medium.com/@williamkoehrsen/facial-recognition-using-googles-convolution
 http://maxmelnick.com/2016/08/31/final-project.html
 Chứng minh Inception_v3 in tensorflow: (PDF)
 https://arxiv.org/pdf/1512.00567v3.pdf
+
+https://medium.com/implodinggradients/tensorflow-or-keras-which-one-should-i-learn-5dd7fa3f9ca0
