@@ -171,3 +171,10 @@ Chứng minh Inception_v3 in tensorflow: (PDF)
 https://arxiv.org/pdf/1512.00567v3.pdf
 
 https://medium.com/implodinggradients/tensorflow-or-keras-which-one-should-i-learn-5dd7fa3f9ca0
+
+
+
+
+Luận văn :+1: 
+Thêm phần định nghĩa các cấu trúc 
+https://medium.com/@williamkoehrsen/object-recognition-with-googles-convolutional-neural-networks-2fe65657ff90
