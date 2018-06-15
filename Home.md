@@ -178,3 +178,8 @@ https://medium.com/implodinggradients/tensorflow-or-keras-which-one-should-i-lea
 Luận văn :+1: 
 Thêm phần định nghĩa các cấu trúc 
 https://medium.com/@williamkoehrsen/object-recognition-with-googles-convolutional-neural-networks-2fe65657ff90
+
+Cái Này rất quan trọng 
+https://blog.athelas.com/a-brief-history-of-cnns-in-image-segmentation-from-r-cnn-to-mask-r-cnn-34ea83205de4
+https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/detection_model_zoo.md
+https://deepmlml.com/rpn-explained.html
