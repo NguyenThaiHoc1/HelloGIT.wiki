@@ -183,3 +183,6 @@ Cái Này rất quan trọng
 https://blog.athelas.com/a-brief-history-of-cnns-in-image-segmentation-from-r-cnn-to-mask-r-cnn-34ea83205de4
 https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/detection_model_zoo.md
 https://deepmlml.com/rpn-explained.html
+
+Cài đặt cuda9.0 trên tensorflow 1.9.0 
+ https://yangcha.github.io/CUDA90/
