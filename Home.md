@@ -186,3 +186,7 @@ https://deepmlml.com/rpn-explained.html
 
 Cài đặt cuda9.0 trên tensorflow 1.9.0 
  https://yangcha.github.io/CUDA90/
+
+Mạng máy tính:
+https://quantrimang.com/cach-tao-keylogger-bang-notepad-123961
+https://quantrimang.com/4-cach-hack-facebook-ban-nen-biet-de-tu-bao-ve-tai-khoan-facebook-cua-minh-143374
