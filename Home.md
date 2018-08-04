@@ -1,6 +1,8 @@
 Những thứ cần đọc 
 1: https://blog.daovanhung.com/post/ngon-ngu-lap-trinh-luu-tru-bien-nhu-the-nao
+
 2: https://greenteapress.com/wp/think-python/ (sách python)
+
 3: https://kipalog.com/posts/Bam-va-luu-password-dung-cach
 
 ------------------------------------------------------------
