@@ -5,6 +5,8 @@ Những thứ cần đọc
 
 3: https://kipalog.com/posts/Bam-va-luu-password-dung-cach
 
+4: https://nguyenvanhieu.vn/gioi-thieu-ve-tensorflow-tutorial/
+
 ------------------------------------------------------------
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
 https://cmusphinx.github.io/wiki/tutorialconcepts/
