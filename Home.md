@@ -7,6 +7,8 @@ Những thứ cần đọc
 
 4: https://nguyenvanhieu.vn/gioi-thieu-ve-tensorflow-tutorial/
 
+5: https://viblo.asia/p/mot-so-ky-thuat-trong-nhan-dang-bien-so-xe-trong-machine-learning-4P85601RZY3
+
 ------------------------------------------------------------
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
 https://cmusphinx.github.io/wiki/tutorialconcepts/
