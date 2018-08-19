@@ -10,6 +10,11 @@ Những thứ cần đọc
 5: https://viblo.asia/p/mot-so-ky-thuat-trong-nhan-dang-bien-so-xe-trong-machine-learning-4P85601RZY3
 
 6: https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_client_applications
+
+7. BGR convert to HSV color space 
+https://stackoverflow.com/questions/17063042/why-do-we-convert-from-rgb-to-hsv
+'HSV color space is consists of 3 matrices, 'hue', 'saturation' and 'value'. In OpenCV, value range for 'hue', 'saturation' and 'value' are respectively 0-179, 0-255 and 0-255. 'Hue' represents the color, 'saturation' represents the amount to which that respective color is mixed with white and 'value' represents the amount to which that respective color is mixed with black'
+
 ------------------------------------------------------------
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
 https://cmusphinx.github.io/wiki/tutorialconcepts/
