@@ -15,6 +15,7 @@ Những thứ cần đọc
 https://stackoverflow.com/questions/17063042/why-do-we-convert-from-rgb-to-hsv
 'HSV color space is consists of 3 matrices, 'hue', 'saturation' and 'value'. In OpenCV, value range for 'hue', 'saturation' and 'value' are respectively 0-179, 0-255 and 0-255. 'Hue' represents the color, 'saturation' represents the amount to which that respective color is mixed with white and 'value' represents the amount to which that respective color is mixed with black'
 
+8: package for Windows (Python) :https://www.lfd.uci.edu/~gohlke/pythonlibs/
 ------------------------------------------------------------
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
 https://cmusphinx.github.io/wiki/tutorialconcepts/
