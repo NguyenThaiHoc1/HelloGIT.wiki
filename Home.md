@@ -19,7 +19,7 @@ https://stackoverflow.com/questions/17063042/why-do-we-convert-from-rgb-to-hsv
 
 9: Tmux vs PM2
 
-10: towardsdatascience
+10: towardsdatascience (https://towardsdatascience.com/types-of-optimization-algorithms-used-in-neural-networks-and-ways-to-optimize-gradient-95ae5d39529f) 
 ------------------------------------------------------------
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
 https://cmusphinx.github.io/wiki/tutorialconcepts/
