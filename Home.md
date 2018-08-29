@@ -18,6 +18,8 @@ https://stackoverflow.com/questions/17063042/why-do-we-convert-from-rgb-to-hsv
 8: package for Windows (Python) :https://www.lfd.uci.edu/~gohlke/pythonlibs/
 
 9: Tmux vs PM2
+
+10: towardsdatascience
 ------------------------------------------------------------
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
 https://cmusphinx.github.io/wiki/tutorialconcepts/
