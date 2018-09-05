@@ -24,6 +24,9 @@ https://stackoverflow.com/questions/17063042/why-do-we-convert-from-rgb-to-hsv
 
 11: batch_size vs epoch
 http://khanhxnguyen.com/deep-learning-3/
+12: Mô hình tượng trưng (Backpropagation algorithm)
+https://medium.com/@raycad.seedotech/convolutional-neural-network-cnn-8d1908c010ab 
+
 ------------------------------------------------------------
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
 https://cmusphinx.github.io/wiki/tutorialconcepts/
