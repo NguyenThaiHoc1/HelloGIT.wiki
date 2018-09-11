@@ -220,3 +220,9 @@ Cài đặt cuda9.0 trên tensorflow 1.9.0
 Mạng máy tính:
 https://quantrimang.com/cach-tao-keylogger-bang-notepad-123961
 https://quantrimang.com/4-cach-hack-facebook-ban-nen-biet-de-tu-bao-ve-tai-khoan-facebook-cua-minh-143374
+
+một vài trang cần biết trước khi làm (Phân loại chất lượng thực phẩm)
+Intel 3D camera D400
+https://github.com/IntelRealSense/librealsense/tree/jupyter/notebooks
+https://github.com/IntelRealSense/librealsense/tree/master/wrappers/python/examples
+
