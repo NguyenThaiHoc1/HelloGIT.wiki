@@ -224,6 +224,7 @@ https://quantrimang.com/4-cach-hack-facebook-ban-nen-biet-de-tu-bao-ve-tai-khoan
 một vài trang cần biết trước khi làm (Phân loại chất lượng thực phẩm)
 Intel 3D camera D400
 Trang chủ: https://github.com/IntelRealSense/librealsense
+https://communities.intel.com/thread/127647 (trang thảo luận)
 https://github.com/IntelRealSense/librealsense/tree/jupyter/notebooks
 https://github.com/IntelRealSense/librealsense/tree/master/wrappers/python/examples
 https://github.com/daavoo/pyntcloud
