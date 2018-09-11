@@ -24,8 +24,16 @@ https://stackoverflow.com/questions/17063042/why-do-we-convert-from-rgb-to-hsv
 
 11: batch_size vs epoch
 http://khanhxnguyen.com/deep-learning-3/
+
 12: Mô hình tượng trưng (Backpropagation algorithm)
 https://medium.com/@raycad.seedotech/convolutional-neural-network-cnn-8d1908c010ab 
+
+13: Event Sourcing
+https://kipalog.com/posts/Thu-tu-message-trong-mo-hinh-Event-Sourcing
+
+14: Command Sourcing
+https://blog.arkency.com/command-sourcing-why-i-am-considering-it/
+
 
 ------------------------------------------------------------
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
