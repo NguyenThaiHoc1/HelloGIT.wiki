@@ -34,7 +34,14 @@ https://kipalog.com/posts/Thu-tu-message-trong-mo-hinh-Event-Sourcing
 14: Command Sourcing
 https://blog.arkency.com/command-sourcing-why-i-am-considering-it/
 
-
+15: relu
+def relu(input):
+    '''Define your relu activation function here'''
+    # Calculate the value for the output of the relu function: output
+    output = max(0, input)
+    
+    # Return the value just calculated
+    return(output)
 ------------------------------------------------------------
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
 https://cmusphinx.github.io/wiki/tutorialconcepts/
