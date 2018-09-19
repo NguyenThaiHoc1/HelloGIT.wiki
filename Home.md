@@ -42,6 +42,10 @@ def relu(input):
     
     # Return the value just calculated
     return(output)
+
+16: Understanding more about NN 
+https://adeshpande3.github.io/A-Beginner%27s-Guide-To-Understanding-Convolutional-Neural-Networks/
+
 ------------------------------------------------------------
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
 https://cmusphinx.github.io/wiki/tutorialconcepts/
