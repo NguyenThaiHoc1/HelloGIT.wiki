@@ -46,6 +46,18 @@ def relu(input):
 16: Understanding more about NN 
 https://adeshpande3.github.io/A-Beginner%27s-Guide-To-Understanding-Convolutional-Neural-Networks/
 
+17: Những điều nên biết 
+https://medium.com/shashwats-blog/3d-mnist-b922a3d07334
+https://github.com/Harry-Zhi/3DMNIST/blob/master/3DMNIST.ipynb
+https://github.com/imshashwataggarwal/3D-MNIST-Image-Classification/tree/master/3D%20MNIST
+https://www.kaggle.com/daavoo/3d-mnist/data#voxelgrid.py
+
+18: NLP 
+https://forum.machinelearningcoban.com/t/vnlp-core-1-bai-toan-tach-tu-tieng-viet-tokenization-word-segmentation/2002/2
+https://github.com/deepai-solutions/core_nlp
+https://github.com/sonvx/word2vecVN
+https://github.com/Kyubyong/wordvectors
+
 ------------------------------------------------------------
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
 https://cmusphinx.github.io/wiki/tutorialconcepts/
