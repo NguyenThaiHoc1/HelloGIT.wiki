@@ -58,6 +58,8 @@ https://github.com/deepai-solutions/core_nlp
 https://github.com/sonvx/word2vecVN
 https://github.com/Kyubyong/wordvectors
 
+19: Tensorflow
+
 ------------------------------------------------------------
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
 https://cmusphinx.github.io/wiki/tutorialconcepts/
