@@ -59,6 +59,7 @@ https://github.com/sonvx/word2vecVN
 https://github.com/Kyubyong/wordvectors
 
 19: Tensorflow
+https://forum.machinelearningcoban.com/t/viet-engine-phan-loai-hinh-anh-bang-neural-network-mot-cach-de-dang-python-tensorflow/2522
 
 ------------------------------------------------------------
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
