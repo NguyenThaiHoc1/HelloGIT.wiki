@@ -70,6 +70,14 @@ http://adventuresinmachinelearning.com/word2vec-tutorial-tensorflow/
 
 https://github.com/pbcquoc/vietnamese_ocr
 
+22: Install Conda-console on Windows 
+
+https://stackoverflow.com/questions/43397018/could-not-find-a-version-that-satisfies-conda-for-python-3
+
+23: >>> Hoc Classify <<<<
+
+http://www.fast.ai/
+
 ------------------------------------------------------------
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
 https://cmusphinx.github.io/wiki/tutorialconcepts/
