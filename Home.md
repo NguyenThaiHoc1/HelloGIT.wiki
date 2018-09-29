@@ -66,6 +66,9 @@ https://forum.machinelearningcoban.com/t/viet-engine-phan-loai-hinh-anh-bang-neu
 http://adventuresinmachinelearning.com/word2vec-keras-tutorial/
 http://adventuresinmachinelearning.com/word2vec-tutorial-tensorflow/
 
+21: Quốc Phạm Bá Cường
+
+https://github.com/pbcquoc/vietnamese_ocr
 
 ------------------------------------------------------------
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
