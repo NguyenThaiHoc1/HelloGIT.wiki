@@ -61,6 +61,11 @@ https://github.com/Kyubyong/wordvectors
 19: Tensorflow
 https://forum.machinelearningcoban.com/t/viet-engine-phan-loai-hinh-anh-bang-neural-network-mot-cach-de-dang-python-tensorflow/2522
 
+20: Word2Vector
+http://adventuresinmachinelearning.com/word2vec-keras-tutorial/
+http://adventuresinmachinelearning.com/word2vec-tutorial-tensorflow/
+
+
 ------------------------------------------------------------
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
 https://cmusphinx.github.io/wiki/tutorialconcepts/
