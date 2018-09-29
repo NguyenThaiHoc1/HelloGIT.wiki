@@ -81,6 +81,10 @@ https://anaconda.org/conda-forge/
 
 http://www.fast.ai/
 
+24: Thiết kế và Export DB (new generate)
+
+https://dbdiagram.io/
+
 ------------------------------------------------------------
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
 https://cmusphinx.github.io/wiki/tutorialconcepts/
