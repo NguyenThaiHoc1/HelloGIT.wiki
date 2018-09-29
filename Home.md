@@ -75,7 +75,7 @@ https://github.com/pbcquoc/vietnamese_ocr
 https://stackoverflow.com/questions/43397018/could-not-find-a-version-that-satisfies-conda-for-python-3
 install pytorch using fastai
 https://stackoverflow.com/questions/47754749/how-to-install-pytorch-in-windows
-
+https://anaconda.org/conda-forge/
 
 23: >>> Hoc Classify <<<<
 
