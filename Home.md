@@ -62,6 +62,7 @@ https://github.com/Kyubyong/wordvectors
 https://forum.machinelearningcoban.com/t/viet-engine-phan-loai-hinh-anh-bang-neural-network-mot-cach-de-dang-python-tensorflow/2522
 
 20: Word2Vector
+
 http://adventuresinmachinelearning.com/word2vec-keras-tutorial/
 http://adventuresinmachinelearning.com/word2vec-tutorial-tensorflow/
 
