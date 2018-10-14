@@ -286,3 +286,6 @@ https://communities.intel.com/thread/127647 (trang thảo luận)
 https://github.com/IntelRealSense/librealsense/tree/jupyter/notebooks
 https://github.com/IntelRealSense/librealsense/tree/master/wrappers/python/examples
 https://github.com/daavoo/pyntcloud
+
+Issue
+https://github.com/IntelRealSense/librealsense/issues/2124
