@@ -85,6 +85,10 @@ http://www.fast.ai/
 
 https://dbdiagram.io/
 
+25: Thuật toán python trình bày dạng code 
+
+http://interactivepython.org/runestone/static/pythonds/index.html
+
 ------------------------------------------------------------
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
 https://cmusphinx.github.io/wiki/tutorialconcepts/
