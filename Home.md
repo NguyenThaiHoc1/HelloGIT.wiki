@@ -89,6 +89,10 @@ https://dbdiagram.io/
 
 http://interactivepython.org/runestone/static/pythonds/index.html
 
+26: Tracker mot diem
+
+https://github.com/zkeenly/Project/blob/Project/people-counting-opencv/pyimagesearch/centroidtracker.py
+
 ------------------------------------------------------------
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
 https://cmusphinx.github.io/wiki/tutorialconcepts/
