@@ -300,3 +300,5 @@ Issue
 https://github.com/IntelRealSense/librealsense/issues/2124
 https://github.com/IntelRealSense/librealsense/issues/2090
 https://github.com/IntelRealSense/librealsense/issues/1735
+https://github.com/IntelRealSense/librealsense/issues/2522
+https://github.com/IntelRealSense/librealsense/tree/master/wrappers/labview
