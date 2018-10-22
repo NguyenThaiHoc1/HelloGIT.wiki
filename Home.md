@@ -93,6 +93,10 @@ http://interactivepython.org/runestone/static/pythonds/index.html
 
 https://github.com/zkeenly/Project/blob/Project/people-counting-opencv/pyimagesearch/centroidtracker.py
 
+27: Học xử lý ảnh 
+
+https://minhng.info/tutorials/opencv-region-of-interest-roi-la-gi.html
+
 ------------------------------------------------------------
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
 https://cmusphinx.github.io/wiki/tutorialconcepts/
