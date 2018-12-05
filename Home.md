@@ -97,6 +97,10 @@ https://github.com/zkeenly/Project/blob/Project/people-counting-opencv/pyimagese
 
 https://minhng.info/tutorials/opencv-region-of-interest-roi-la-gi.html
 
+28: Djangon Struct
+
+https://github.com/djstein/modern-django
+
 ------------------------------------------------------------
 JavaFX+Sphinx4+TextField : Requested in Commends Quick Update
 https://cmusphinx.github.io/wiki/tutorialconcepts/
