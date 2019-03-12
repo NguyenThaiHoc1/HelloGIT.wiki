@@ -310,3 +310,18 @@ https://github.com/IntelRealSense/librealsense/issues/2090
 https://github.com/IntelRealSense/librealsense/issues/1735
 https://github.com/IntelRealSense/librealsense/issues/2522
 https://github.com/IntelRealSense/librealsense/tree/master/wrappers/labview
+
+Yolo
+sửa lỗi fopen: 
+find . -type f -name "*.txt" -print0 | xargs -0 dos2unix
+
+medium hướng dẫn:
+https://medium.com/@manivannan_data/how-to-train-yolov2-to-detect-custom-objects-9010df784f36?fbclid=IwAR1yvcuTlNjXz75dSyAjiw-k-3TAutPYu-zVQiAWRimZYMpjrFNUwZxyt1g
+
+Hướng dẫn train của darknet
+https://github.com/AlexeyAB/darknet?fbclid=IwAR2uBIcvAKbYdj9vPiFCJLatcvefiJlolp2ZOTbE2rPriRdPnSzCZ19k60U#how-to-train-to-detect-your-custom-objects
+
+Học hiểu về machine learning các lĩnh vực
+https://datascience-enthusiast.com/DL/Autonomous_driving_Car_detection.html?fbclid=IwAR038v8FG4kmAb16NVYhVsaM3hv3YSaQjTbL8hQsAmoAZ78jMq08WRQuLjg
+
+https://github.com/JudasDie/deeplearning.ai?fbclid=IwAR1fkW77ElCU4KcenXbLfzVK57aENp6Dt1hLCMKDHH05lZ47gyS0I9Z97-U
